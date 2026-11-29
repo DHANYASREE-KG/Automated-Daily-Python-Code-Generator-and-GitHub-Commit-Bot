@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T12:07:38.567697+00:00",
-  "total_programs": 49,
+  "last_updated": "2026-11-29T12:20:41.049110+00:00",
+  "total_programs": 50,
   "programs": [
     {
       "id": "basics_01",
@@ -540,6 +540,17 @@
       "source": "curated-template",
       "generated_date": "2026-11-28",
       "timestamp": "2026-11-28T12:07:38.567697+00:00"
+    },
+    {
+      "id": "basics_08",
+      "category": "basics",
+      "filename": "programs/basics/08_temperature_converter.py",
+      "title": "Temperature Converter Unit Utility",
+      "summary": "Converts temperatures between Celsius, Fahrenheit, and Kelvin",
+      "content_hash": "753b9a79ebe0d0804e20c25c33cf5b0e7bcb98fc9e15859cc00fd06f0f2624b2",
+      "source": "curated-template",
+      "generated_date": "2026-11-29",
+      "timestamp": "2026-11-29T12:20:41.049110+00:00"
     }
   ]
 }
