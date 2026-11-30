@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T12:20:41.049110+00:00",
-  "total_programs": 50,
+  "last_updated": "2026-11-30T14:10:30.961759+00:00",
+  "total_programs": 51,
   "programs": [
     {
       "id": "basics_01",
@@ -551,6 +551,17 @@
       "source": "curated-template",
       "generated_date": "2026-11-29",
       "timestamp": "2026-11-29T12:20:41.049110+00:00"
+    },
+    {
+      "id": "strings_08",
+      "category": "strings",
+      "filename": "programs/strings/08_sentence_word_reverser.py",
+      "title": "Sentence Word Reverser",
+      "summary": "Reverses the order of words in a sentence without changing individual letters",
+      "content_hash": "ce8995adb084238eaa1d9cd249ec200cf63554a15fcbf1fc9829ce2d41f67991",
+      "source": "curated-template",
+      "generated_date": "2026-11-30",
+      "timestamp": "2026-11-30T14:10:30.961759+00:00"
     }
   ]
 }
