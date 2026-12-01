@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T14:10:30.961759+00:00",
-  "total_programs": 51,
+  "last_updated": "2026-12-01T21:46:21.493316+00:00",
+  "total_programs": 52,
   "programs": [
     {
       "id": "basics_01",
@@ -562,6 +562,17 @@
       "source": "curated-template",
       "generated_date": "2026-11-30",
       "timestamp": "2026-11-30T14:10:30.961759+00:00"
+    },
+    {
+      "id": "lists_08",
+      "category": "lists",
+      "filename": "programs/lists/08_sliding_window_max.py",
+      "title": "Sliding Window Maximum Finder",
+      "summary": "Computes the maximum element within every sliding window of size K",
+      "content_hash": "8f9a705692b2139e4110a5b4d0d4dab7f609e58591506d7a9842055a64e2d13b",
+      "source": "curated-template",
+      "generated_date": "2026-12-01",
+      "timestamp": "2026-12-01T21:46:21.493316+00:00"
     }
   ]
 }
