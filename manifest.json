@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T21:46:21.493316+00:00",
-  "total_programs": 52,
+  "last_updated": "2026-12-03T02:52:53.554830+00:00",
+  "total_programs": 53,
   "programs": [
     {
       "id": "basics_01",
@@ -573,6 +573,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-01",
       "timestamp": "2026-12-01T21:46:21.493316+00:00"
+    },
+    {
+      "id": "functions_08",
+      "category": "functions",
+      "filename": "programs/functions/08_currying_utility.py",
+      "title": "Function Currying and Partial Application",
+      "summary": "Transforms multi-argument functions into chains of single-argument functions",
+      "content_hash": "8c9c7ad1e612200a1cb900389ef0ed5f192531809a0a53ff23f2457ac18a7d2a",
+      "source": "curated-template",
+      "generated_date": "2026-12-03",
+      "timestamp": "2026-12-03T02:52:53.554830+00:00"
     }
   ]
 }
