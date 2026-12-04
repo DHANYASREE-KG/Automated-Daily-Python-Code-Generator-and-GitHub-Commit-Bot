@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T02:52:53.554830+00:00",
-  "total_programs": 53,
+  "last_updated": "2026-12-04T04:40:36.566084+00:00",
+  "total_programs": 54,
   "programs": [
     {
       "id": "basics_01",
@@ -584,6 +584,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-03",
       "timestamp": "2026-12-03T02:52:53.554830+00:00"
+    },
+    {
+      "id": "oop_08",
+      "category": "oop",
+      "filename": "programs/oop/08_employee_payroll.py",
+      "title": "Employee Payroll and Compensation Models",
+      "summary": "Models salaried and hourly employees with custom paycheck computations",
+      "content_hash": "d3f61a0d065fdd90295f849c1eb70d6876ed38593949bca408a9316071a6968c",
+      "source": "curated-template",
+      "generated_date": "2026-12-04",
+      "timestamp": "2026-12-04T04:40:36.566084+00:00"
     }
   ]
 }
