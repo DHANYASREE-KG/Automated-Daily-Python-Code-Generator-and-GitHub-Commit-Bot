@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T04:40:36.566084+00:00",
-  "total_programs": 54,
+  "last_updated": "2026-12-05T12:24:40.672322+00:00",
+  "total_programs": 55,
   "programs": [
     {
       "id": "basics_01",
@@ -595,6 +595,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-04",
       "timestamp": "2026-12-04T04:40:36.566084+00:00"
+    },
+    {
+      "id": "dsa_08",
+      "category": "dsa",
+      "filename": "programs/dsa/08_valid_parentheses.py",
+      "title": "Valid Parentheses and Bracket Validator",
+      "summary": "Uses a stack to validate proper nesting of round, curly, and square brackets",
+      "content_hash": "3834ca355c0157039dc0f7ec69aad2094cda399ad19bf6afd4a23fc0fbea3325",
+      "source": "curated-template",
+      "generated_date": "2026-12-05",
+      "timestamp": "2026-12-05T12:24:40.672322+00:00"
     }
   ]
 }
