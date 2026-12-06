@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T12:24:40.672322+00:00",
-  "total_programs": 55,
+  "last_updated": "2026-12-06T12:20:59.175185+00:00",
+  "total_programs": 56,
   "programs": [
     {
       "id": "basics_01",
@@ -606,6 +606,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-05",
       "timestamp": "2026-12-05T12:24:40.672322+00:00"
+    },
+    {
+      "id": "utilities_08",
+      "category": "utilities",
+      "filename": "programs/utilities/08_file_categorizer.py",
+      "title": "File Extension Categorizer Utility",
+      "summary": "Groups filenames into categories such as Code, Image, Document, or Audio",
+      "content_hash": "95d156adbea6404c3739be0c7442c9f2f9a8595bdc72a368bd5df75a96a551ac",
+      "source": "curated-template",
+      "generated_date": "2026-12-06",
+      "timestamp": "2026-12-06T12:20:59.175185+00:00"
     }
   ]
 }
