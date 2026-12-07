@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T12:20:59.175185+00:00",
-  "total_programs": 56,
+  "last_updated": "2026-12-07T13:58:27.454037+00:00",
+  "total_programs": 57,
   "programs": [
     {
       "id": "basics_01",
@@ -617,6 +617,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-06",
       "timestamp": "2026-12-06T12:20:59.175185+00:00"
+    },
+    {
+      "id": "basics_09",
+      "category": "basics",
+      "filename": "programs/basics/09_bmi_calculator.py",
+      "title": "Body Mass Index (BMI) Health Calculator",
+      "summary": "Calculates BMI and classifies health category based on WHO guidelines",
+      "content_hash": "6542f088d9e5337d153e3d858a287267bc660752b69036e5b699a94effdef5ea",
+      "source": "curated-template",
+      "generated_date": "2026-12-07",
+      "timestamp": "2026-12-07T13:58:27.454037+00:00"
     }
   ]
 }
