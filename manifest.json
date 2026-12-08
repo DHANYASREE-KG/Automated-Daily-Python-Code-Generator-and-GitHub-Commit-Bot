@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T13:58:27.454037+00:00",
-  "total_programs": 57,
+  "last_updated": "2026-12-08T14:45:48.970695+00:00",
+  "total_programs": 58,
   "programs": [
     {
       "id": "basics_01",
@@ -628,6 +628,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-07",
       "timestamp": "2026-12-07T13:58:27.454037+00:00"
+    },
+    {
+      "id": "strings_09",
+      "category": "strings",
+      "filename": "programs/strings/09_pangram_checker.py",
+      "title": "Alphabetical Pangram Checker",
+      "summary": "Determines if a sentence contains every letter of the English alphabet",
+      "content_hash": "abdf3b3d0893c57ff351ca2e412bed94a60891939e5970b0f74c9f8f9f7046e7",
+      "source": "curated-template",
+      "generated_date": "2026-12-08",
+      "timestamp": "2026-12-08T14:45:48.970695+00:00"
     }
   ]
 }
