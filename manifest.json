@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T14:45:48.970695+00:00",
-  "total_programs": 58,
+  "last_updated": "2026-12-09T17:09:27.674912+00:00",
+  "total_programs": 59,
   "programs": [
     {
       "id": "basics_01",
@@ -639,6 +639,17 @@
       "source": "curated-template",
       "generated_date": "2026-12-08",
       "timestamp": "2026-12-08T14:45:48.970695+00:00"
+    },
+    {
+      "id": "lists_09",
+      "category": "lists",
+      "filename": "programs/lists/09_merge_sorted_lists.py",
+      "title": "Merge Two Sorted Lists",
+      "summary": "Combines two pre-sorted lists into a single sorted list in O(n+m) time",
+      "content_hash": "3fc3269cf815c1e10d943025db9200fef263c30c6da419ca14beec4d6ac2edd0",
+      "source": "curated-template",
+      "generated_date": "2026-12-09",
+      "timestamp": "2026-12-09T17:09:27.674912+00:00"
     }
   ]
 }
